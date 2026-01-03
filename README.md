@@ -52,7 +52,7 @@ The project includes **JWT authentication**, **automatic database seeding**, **C
 | Framework       | NestJS (Node.js) |
 | Language        | TypeScript |
 | ORM             | Sequelize |
-| Database        | PostgreSQL |
+| Database        | MySql |
 | Authentication  | JWT |
 | File Handling   | Multer, csv-parser |
 | Documentation   | Swagger (OpenAPI) |
