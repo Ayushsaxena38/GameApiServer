@@ -63,5 +63,5 @@ The project includes **JWT authentication**, **automatic database seeding**, **C
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Ayushsaxena38/GameAPI
-cd GameAPI
+git clone https://github.com/Ayushsaxena38/GameApiServer
+cd GameApiServer
